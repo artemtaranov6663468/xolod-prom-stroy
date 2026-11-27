@@ -189,6 +189,10 @@ footer .ig a { font-weight: 800; }
 .req div { display: grid; grid-template-columns: 110px 1fr; gap: 8px; padding: 6px 0; }
 .req dt { color: var(--muted); font-size: 13px; }
 .req dd { margin: 0; font-weight: 800; overflow-wrap: anywhere; }
+.mail {
+  color: var(--teal); font-weight: 800; text-decoration: none;
+  letter-spacing: 0; overflow-wrap: anywhere; word-break: break-word;
+}
 .person .btn { width: 100%; }
 
 @media (max-width: 980px) {
