@@ -555,7 +555,7 @@ const PROJECTS = [
       uz: "Issiqlik va sovuq, fankoillarni o‘rnatish.",
       en: "Heating and cooling, installation of fan coils."
     } },
-  { city: "tashkent", img: "img/majilis.jpg", map: "Законодательная палата Олий Мажлис Ташкент",
+  { city: "tashkent", map: "Законодательная палата Олий Мажлис Ташкент",
     title: { ru: "Законодательная палата Олий Мажлиса", uz: "Oliy Majlis Qonunchilik palatasi", en: "Legislative Chamber of the Oliy Majlis" },
     place: { ru: "Ташкент", uz: "Toshkent", en: "Tashkent" },
     work: {
@@ -571,12 +571,7 @@ const PROJECTS = [
       uz: "Eski tizimni yechish va yangi issiqlik-sovuqni o‘rnatish, fankoillar, chiller.",
       en: "Removal of the old system and installation of new heating and cooling, fan coils, a chiller."
     } },
-  { city: "tashkent", img: "img/finance.jpg", map: "Министерство экономики и финансов Узбекистана Ташкент",
-    credit: {
-      ru: "Открытое фото площади Мустакиллик: на туристическом сайте кадр подписан зданием Министерства финансов. Министерство стоит на улице Истиклол, 29. Это здание, не снимок котельной.",
-      uz: "Mustaqillik maydonining ochiq surati: sayyohlik saytida kadr Moliya vazirligi binosi deb yozilgan. Vazirlik Istiqlol ko‘chasi, 29-uyda. Bu bino, qozonxona surati emas.",
-      en: "A public photo of Mustaqillik Square. A travel site captions the frame as the Ministry of Finance building. The ministry is at 29 Istiklol Street. The building, not a photo of the boiler plant."
-    },
+  { city: "tashkent", map: "Министерство экономики и финансов Узбекистана Ташкент",
     title: { ru: "Министерство экономики и финансов", uz: "Iqtisodiyot va moliya vazirligi", en: "Ministry of Economy and Finance" },
     place: { ru: "Ташкент", uz: "Toshkent", en: "Tashkent" },
     work: {
@@ -584,12 +579,7 @@ const PROJECTS = [
       uz: "Issiqlik va sovuqni yechish va o‘rnatish, chiller va gradirnya.",
       en: "Removal and installation of heating and cooling, a chiller and a cooling tower."
     } },
-  { city: "tashkent", img: "img/islamic.jpg", map: "Центр исламской цивилизации Ташкент",
-    credit: {
-      ru: "Открытое фото Центра исламской цивилизации в Ташкенте. В письме объект назван центром исламской культуры. Это здание, не снимок котельной.",
-      uz: "Toshkentdagi Islom sivilizatsiyasi markazining ochiq surati. Xatda obyekt islom madaniyati markazi deb yozilgan. Bu bino, qozonxona surati emas.",
-      en: "A public photo of the Center of Islamic Civilization in Tashkent. The letter names the Center of Islamic Culture. This is the building, not a photo of the boiler plant."
-    },
+  { city: "tashkent", map: "Центр исламской цивилизации Ташкент",
     title: { ru: "Центр исламской культуры", uz: "Islom madaniyati markazi", en: "Center of Islamic Culture" },
     place: { ru: "Ташкент", uz: "Toshkent", en: "Tashkent" },
     work: {
@@ -597,7 +587,7 @@ const PROJECTS = [
       uz: "Qozonxona: qozonlarni ulash, ichki gaz, suvni tayyorlash.",
       en: "Boiler plant: boiler piping, indoor gas, water treatment."
     } },
-  { city: "tashkent", img: "img/theatre.jpg", map: "Театр Хамза Ташкент",
+  { city: "tashkent", map: "Театр Хамза Ташкент",
     title: { ru: "Театр «Хамза»", uz: "«Hamza» teatri", en: "Hamza Theatre" },
     place: { ru: "Ташкент", uz: "Toshkent", en: "Tashkent" },
     work: {
@@ -856,10 +846,48 @@ function cardText() {
   ].join("\n");
 }
 
+let heroIndex = 0;
+let heroBuilt = false;
+
+function heroList() {
+  return PROJECTS.filter((p) => p.img);
+}
+
+function showHero(i) {
+  const root = document.getElementById("hero-slides");
+  const label = document.getElementById("hero-obj");
+  if (!root) return;
+  const list = heroList();
+  if (!list.length) return;
+  heroIndex = (i + list.length) % list.length;
+  root.querySelectorAll(".hero-photo").forEach((img, n) => {
+    img.classList.toggle("on", n === heroIndex);
+  });
+  if (label) {
+    const item = list[heroIndex];
+    label.textContent = item.title[lang] + " · " + item.place[lang];
+  }
+}
+
+function initHero() {
+  const root = document.getElementById("hero-slides");
+  if (!root) return;
+  const list = heroList();
+  if (!heroBuilt) {
+    root.innerHTML = list.map((p) => `<img class="hero-photo" src="${esc(p.img)}" alt="">`).join("");
+    heroBuilt = true;
+    setInterval(() => {
+      if (!document.hidden) showHero(heroIndex + 1);
+    }, 5000);
+  }
+  showHero(heroIndex);
+}
+
 function refresh() {
   applyStatic();
   renderFilters();
   renderProjects();
+  initHero();
 }
 
 document.querySelectorAll(".langs button").forEach((btn) => {
