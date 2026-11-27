@@ -13,11 +13,21 @@ const I18N = {
     coCharter: "Устав разрешает строительство, монтаж и пусконаладку, проектные и инженерные работы, поставку материалов и оборудования, а также иную деятельность, не запрещённую законом. Если для работы нужна лицензия, устав прямо говорит: её начинают только после получения лицензии. Отдельного лицензионного бланка в присланном пакете нет, поэтому сайт не указывает номер лицензии.",
     coPart: "По уставу от 1 декабря 2023 года участник — Азимова Нодира Махамад-Зарифовна, доля 100%, уставный фонд 1 502 304 348 сум. Паспорт, дата рождения и личные налоговые номера на сайт не ставятся. Для звонков компания указала: директор Александр Семихатов, заместитель Артём Таранов, учредитель Даврон Турсунов.",
     coBank: "На фирменном письме указаны почта xolodpromstroy@mail.ru, телефон +998 97 777 85 33, расчётный счёт 20208000405145465001, МФО 00981, СТИР 306879816.",
-    kicker: "Инженерные системы зданий",
-    lead: "Ставим отопление, холод, вентиляцию и пожаротушение на крупных объектах Узбекистана. Ниже — кто компания, что уже сделано и кому звонить.",
+    kicker: "Комплексный монтаж инженерных систем",
+    dir5p: "Вода, канализация и ливнёвка: аэропорт, ЦКБ, «Шарк», Сергели, Мега Маркет Чинор, Bobur Residence и SEUL.",
+    lead: "Ставим отопление, холод, вентиляцию и пожаротушение на крупных объектах Узбекистана. Ниже — что за компания, что уже сделано и кому звонить.",
     toContacts: "Кому звонить",
     toObjects: "27 объектов",
     toFacts: "Реквизиты",
+    btnProjects: "Наши проекты",
+    btnContact: "Связаться с нами",
+    heroCredit: "Фото Humo Arena из открытого источника. Это здание, не снимок монтажа.",
+    dir1: "Вентиляция",
+    dir2: "Кондиционирование",
+    dir3: "Отопление",
+    dir4: "Холодоснабжение",
+    dir5: "Водоснабжение и канализация",
+    dir6: "Пожаротушение",
     innLabel: "ИНН / СТИР",
     nameLabel: "Название",
     addrLabel: "Адрес",
@@ -97,7 +107,7 @@ const I18N = {
     sc3: "теплообменников в STROYMART",
     sc4: "бойлерных в Almazar City",
     sc5: "объектов в письме 2025 года",
-    ct1: "15 объектов, от аэропорта до Олий Мажлиса",
+    ct1: "17 объектов, от аэропорта до Олий Мажлиса",
     ct2: "Мега Маркет Чинор",
     ct3: "президентская школа",
     ct4: "гостиница",
@@ -168,11 +178,21 @@ const I18N = {
     coCharter: "Ustav qurilish, montaj va ishga tushirish, loyiha va injiniring ishlari, material va uskunani yetkazib berish hamda qonun taqiqlamagan boshqa faoliyatga ruxsat beradi. Litsenziya kerak bo‘lsa, ustav aniq yozadi: ish faqat litsenziya olingach boshlanadi. Yuborilgan paketda alohida litsenziya blanki yo‘q, shuning uchun saytda litsenziya raqami yo‘q.",
     coPart: "2023-yil 1-dekabrdagi ustav bo‘yicha ishtirokchi — Azimova Nodira Maxamad-Zarifovna, ulush 100%, ustav fondi 1 502 304 348 so‘m. Pasport, tug‘ilgan sana va shaxsiy soliq raqamlari saytga qo‘yilmaydi. Qo‘ng‘iroq uchun kompaniya ko‘rsatganlar: direktor Aleksandr Semixatov, o‘rinbosar Artyom Taranov, ta’sischi Davron Tursunov.",
     coBank: "Firma xatida pochta xolodpromstroy@mail.ru, telefon +998 97 777 85 33, hisob 20208000405145465001, MFO 00981, STIR 306879816.",
-    kicker: "Bino muhandislik tizimlari",
+    kicker: "Muhandislik tizimlarini kompleks montaj qilish",
+    dir5p: "Suv, oqova va yomg‘ir kanalizatsiyasi: aeroport, MTB, «Sharq», Sergeli, Mega Market Chinor, Bobur Residence va SEUL.",
     lead: "O‘zbekistondagi yirik obyektlarda isitish, sovutish, ventilyatsiya va yong‘inga qarshi tizimlarni o‘rnatamiz. Pastda kompaniya, bajarilgan ishlar va kimga qo‘ng‘iroq qilish kerakligi yozilgan.",
     toContacts: "Kimga qo‘ng‘iroq",
     toObjects: "27 ta obyekt",
     toFacts: "Rekvizitlar",
+    btnProjects: "Bizning loyihalar",
+    btnContact: "Bog‘lanish",
+    heroCredit: "Humo Arenaning ochiq manbadagi surati. Bu bino, montaj surati emas.",
+    dir1: "Ventilyatsiya",
+    dir2: "Konditsionerlash",
+    dir3: "Isitish",
+    dir4: "Sovuq ta’minot",
+    dir5: "Suv va kanalizatsiya",
+    dir6: "Yong‘in o‘chirish",
     innLabel: "STIR",
     nameLabel: "Nomi",
     addrLabel: "Manzil",
@@ -252,7 +272,7 @@ const I18N = {
     sc3: "STROYMART issiqlik almashtirgichlari",
     sc4: "Almazar City boylerxonalari",
     sc5: "2025-yilgi xatdagi obyektlar",
-    ct1: "15 ta obyekt, aeroportdan Oliy Majlisgacha",
+    ct1: "17 ta obyekt, aeroportdan Oliy Majlisgacha",
     ct2: "Mega Market Chinor",
     ct3: "prezident maktabi",
     ct4: "mehmonxona",
@@ -323,11 +343,21 @@ const I18N = {
     coCharter: "The charter allows construction, installation and commissioning, design and engineering work, supply of materials and equipment, and other activity that the law does not forbid. If a license is required, the charter says the work starts only after the license is obtained. The package has no separate license card, so this site does not state a license number.",
     coPart: "Under the charter of 1 December 2023 the participant is Azimova Nodira Maxamad-Zarifovna, 100% share, charter capital 1,502,304,348 soum. Passport, date of birth and personal tax numbers are not published. The company gave these call contacts: director Aleksandr Semikhatov, deputy Artem Taranov, founder Davron Tursunov.",
     coBank: "The letterhead shows email xolodpromstroy@mail.ru, phone +998 97 777 85 33, account 20208000405145465001, bank code 00981, tax ID 306879816.",
-    kicker: "Building engineering systems",
-    lead: "We install heating, cooling, ventilation and fire protection on major sites in Uzbekistan. Below: who the company is, what has been done, and who to call.",
+    kicker: "Complete installation of engineering systems",
+    dir5p: "Water, drains and storm drainage: the airport, the hospital, Shark, Sergeli, Mega Market Chinor, Bobur Residence and SEUL.",
+    lead: "We install heating, cooling, ventilation and fire protection on major sites in Uzbekistan. Below: what the company is, what has been done, and who to call.",
     toContacts: "Who to call",
     toObjects: "27 sites",
     toFacts: "Company details",
+    btnProjects: "Our projects",
+    btnContact: "Contact us",
+    heroCredit: "A public photo of Humo Arena. The building, not a photo of the installation.",
+    dir1: "Ventilation",
+    dir2: "Air conditioning",
+    dir3: "Heating",
+    dir4: "Cooling supply",
+    dir5: "Water and drainage",
+    dir6: "Fire protection",
     innLabel: "Tax ID / STIR",
     nameLabel: "Name",
     addrLabel: "Address",
@@ -407,7 +437,7 @@ const I18N = {
     sc3: "heat exchangers at STROYMART",
     sc4: "hot-water rooms at Almazar City",
     sc5: "sites in the 2025 letter",
-    ct1: "15 sites, from the airport to the Oliy Majlis",
+    ct1: "17 sites, from the airport to the Oliy Majlis",
     ct2: "Mega Market Chinor",
     ct3: "presidential school",
     ct4: "hotel",
@@ -856,10 +886,18 @@ if (searchBox) searchBox.addEventListener("input", renderProjects);
 
 const menuBtn = document.getElementById("menu");
 const nav = document.getElementById("nav");
-if (menuBtn && nav) menuBtn.addEventListener("click", () => {
-  const open = nav.classList.toggle("open");
-  menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-});
+if (menuBtn && nav) {
+  menuBtn.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  nav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      nav.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    });
+  });
+}
 
 const copyBtn = document.getElementById("copy-card");
 if (copyBtn) copyBtn.addEventListener("click", async () => {

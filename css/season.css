@@ -1,6 +1,6 @@
 .wx-bar {
-  border-bottom: 1px solid rgba(213, 227, 231, 0.9);
-  background: rgba(255, 255, 255, 0.62);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(8, 16, 28, 0.35);
 }
 .wx-inner {
   display: flex;
@@ -15,33 +15,34 @@
   align-items: center;
   gap: 8px;
   min-width: 0;
-  color: var(--deep);
+  color: #fff;
   font-size: 13px;
   font-weight: 700;
 }
 .wx-ico { width: 20px; height: 20px; flex: none; }
 .wx-ico svg { width: 20px; height: 20px; display: block; }
 .wx-temp { font-weight: 800; font-variant-numeric: tabular-nums; }
-.wx-city { color: var(--muted); font-weight: 700; }
+.wx-city { color: #b7c6d6; font-weight: 700; }
 .wx-meta {
   display: flex;
   gap: 10px;
-  color: var(--muted);
+  color: #b7c6d6;
   font-size: 12px;
   font-weight: 600;
 }
 .wx-toggle {
   flex: none;
   border: 1px solid var(--line);
-  background: #fff;
-  color: var(--deep);
+  background: transparent;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.28);
   border-radius: 999px;
   padding: 4px 10px;
   font-size: 12px;
   font-weight: 800;
   cursor: pointer;
 }
-.wx-toggle[aria-pressed="false"] { color: var(--muted); background: transparent; }
+.wx-toggle[aria-pressed="false"] { color: #b7c6d6; background: transparent; }
 
 .fx-canvas {
   position: fixed;
