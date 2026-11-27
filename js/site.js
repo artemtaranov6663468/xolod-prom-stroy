@@ -911,30 +911,12 @@ function refresh() {
   initHero();
 }
 
-function enterLang(next) {
-  lang = next;
-  localStorage.setItem("xps-lang", lang);
-  localStorage.setItem("xps-lang-picked", "1");
-  const gate = document.getElementById("lang-gate");
-  if (gate) gate.hidden = true;
-  document.body.classList.remove("gate-on");
-  refresh();
-}
-
-(function langGate() {
-  const gate = document.getElementById("lang-gate");
-  if (!gate) return;
-  if (!localStorage.getItem("xps-lang-picked")) {
-    gate.hidden = false;
-    document.body.classList.add("gate-on");
-  }
-  gate.querySelectorAll("[data-enter]").forEach((btn) => {
-    btn.addEventListener("click", () => enterLang(btn.dataset.enter));
-  });
-})();
-
 document.querySelectorAll(".langs button").forEach((btn) => {
-  btn.addEventListener("click", () => enterLang(btn.dataset.lang));
+  btn.addEventListener("click", () => {
+    lang = btn.dataset.lang;
+    localStorage.setItem("xps-lang", lang);
+    refresh();
+  });
 });
 
 const filters = document.getElementById("filters");
