@@ -161,7 +161,9 @@ const I18N = {
     f12v: "Директор — Александр Семихатов, +998 97 777 85 33. Заместитель директора — Артём Таранов, +998 97 102 09 49. Учредитель — Даврон Турсунов, +998 95 033 34 00.",
     note: "Код территории МҲОБТ: 1726280 — город Ташкент, Алмазарский район. Карту офиса можно открыть по кнопке ниже.",
     openMap: "Открыть офис на карте",
-    footer: "Ташкент, ул. Уста Ширин, 136. ИНН 306879816."
+    footer: "Ташкент, ул. Уста Ширин, 136. ИНН 306879816.",
+    gateLead: "Выберите язык",
+    igNote: "Так же можете посмотреть фото и видео работ в нашем инстаграме."
   },
   uz: {
     brandSub: "Toshkent · 2019-yildan",
@@ -325,7 +327,9 @@ const I18N = {
     f12v: "Direktor — Aleksandr Semixatov, +998 97 777 85 33. Direktor o‘rinbosari — Artyom Taranov, +998 97 102 09 49. Ta’sischi — Davron Tursunov, +998 95 033 34 00.",
     note: "MHOBT hudud kodi: 1726280 — Toshkent shahri, Olmazor tumani. Ofis xaritasini pastdagi tugma ochadi.",
     openMap: "Ofisni xaritada ochish",
-    footer: "Toshkent, Usta Shirin ko‘chasi, 136. STIR 306879816."
+    footer: "Toshkent, Usta Shirin ko‘chasi, 136. STIR 306879816.",
+    gateLead: "Tilni tanlang",
+    igNote: "Ishlarimizning foto va videolarini Instagram sahifamizda ham ko‘rishingiz mumkin."
   },
   en: {
     brandSub: "Tashkent · since 2019",
@@ -489,7 +493,9 @@ const I18N = {
     f12v: "Director — Aleksandr Semikhatov, +998 97 777 85 33. Deputy director — Artem Taranov, +998 97 102 09 49. Founder — Davron Tursunov, +998 95 033 34 00.",
     note: "Territory code MHOBT: 1726280 — Tashkent, Olmazor district. The button below opens the office on the map.",
     openMap: "Open the office on the map",
-    footer: "Tashkent, 136 Usta Shirin street. Tax ID 306879816."
+    footer: "Tashkent, 136 Usta Shirin street. Tax ID 306879816.",
+    gateLead: "Choose a language",
+    igNote: "You can also see photos and videos of our work on our Instagram."
   }
 };
 
@@ -555,7 +561,12 @@ const PROJECTS = [
       uz: "Issiqlik va sovuq, fankoillarni o‘rnatish.",
       en: "Heating and cooling, installation of fan coils."
     } },
-  { city: "tashkent", map: "Законодательная палата Олий Мажлис Ташкент",
+  { city: "tashkent", img: "img/majilis.jpg", map: "Законодательная палата Олий Мажлис Бунёдкор Ташкент",
+    credit: {
+      ru: "Открытое фото здания Законодательной палаты на проспекте Бунёдкор, рядом с парком Milliy Bog: белый куб с бирюзовым куполом. Это не сенат на площади Мустакиллик.",
+      uz: "Bunyodkor shoh ko‘chasidagi Qonunchilik palatasi binosining ochiq surati, Milliy Bog yonida: oq kub va firuza gumbaz. Bu Mustaqillik maydonidagi Senat emas.",
+      en: "A public photo of the Legislative Chamber on Bunyodkor Avenue by Milliy Bog park: a white cube with a turquoise dome. Not the Senate on Mustaqillik Square."
+    },
     title: { ru: "Законодательная палата Олий Мажлиса", uz: "Oliy Majlis Qonunchilik palatasi", en: "Legislative Chamber of the Oliy Majlis" },
     place: { ru: "Ташкент", uz: "Toshkent", en: "Tashkent" },
     work: {
@@ -579,7 +590,12 @@ const PROJECTS = [
       uz: "Issiqlik va sovuqni yechish va o‘rnatish, chiller va gradirnya.",
       en: "Removal and installation of heating and cooling, a chiller and a cooling tower."
     } },
-  { city: "tashkent", map: "Центр исламской цивилизации Ташкент",
+  { city: "tashkent", img: "img/islamic.jpg", map: "Центр исламской цивилизации Ташкент",
+    credit: {
+      ru: "Открытое фото Центра исламской цивилизации у Хаст-Имама. В письме объект назван центром исламской культуры — это то же новое здание. Снимок места, не котельной.",
+      uz: "Hazrati Imom yonidagi Islom sivilizatsiyasi markazining ochiq surati. Xatda obyekt islom madaniyati markazi deb yozilgan — bu o‘sha yangi bino. Joy surati, qozonxona emas.",
+      en: "A public photo of the Center of Islamic Civilization by Hast Imam. The letter says Center of Islamic Culture — the same new building. A photo of the place, not of the boiler plant."
+    },
     title: { ru: "Центр исламской культуры", uz: "Islom madaniyati markazi", en: "Center of Islamic Culture" },
     place: { ru: "Ташкент", uz: "Toshkent", en: "Tashkent" },
     work: {
@@ -587,7 +603,12 @@ const PROJECTS = [
       uz: "Qozonxona: qozonlarni ulash, ichki gaz, suvni tayyorlash.",
       en: "Boiler plant: boiler piping, indoor gas, water treatment."
     } },
-  { city: "tashkent", map: "Театр Хамза Ташкент",
+  { city: "tashkent", img: "img/theatre.jpg", map: "Узбекский национальный академический драматический театр Навои 34",
+    credit: {
+      ru: "Открытое фото Узбекского национального академического драматического театра (бывший театр Хамза), улица Навои, 34. Это не Большой театр Навои у фонтана.",
+      uz: "O‘zbek milliy akademik drama teatri (sobiq Hamza teatri) ochiq surati, Navoiy ko‘chasi, 34-uy. Bu favvoradagi Alisher Navoiy katta teatri emas.",
+      en: "A public photo of the Uzbek National Academic Drama Theatre (formerly Hamza Theatre), 34 Navoi Street. Not the Navoi opera house by the fountain."
+    },
     title: { ru: "Театр «Хамза»", uz: "«Hamza» teatri", en: "Hamza Theatre" },
     place: { ru: "Ташкент", uz: "Toshkent", en: "Tashkent" },
     work: {
@@ -890,12 +911,30 @@ function refresh() {
   initHero();
 }
 
-document.querySelectorAll(".langs button").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    lang = btn.dataset.lang;
-    localStorage.setItem("xps-lang", lang);
-    refresh();
+function enterLang(next) {
+  lang = next;
+  localStorage.setItem("xps-lang", lang);
+  localStorage.setItem("xps-lang-picked", "1");
+  const gate = document.getElementById("lang-gate");
+  if (gate) gate.hidden = true;
+  document.body.classList.remove("gate-on");
+  refresh();
+}
+
+(function langGate() {
+  const gate = document.getElementById("lang-gate");
+  if (!gate) return;
+  if (!localStorage.getItem("xps-lang-picked")) {
+    gate.hidden = false;
+    document.body.classList.add("gate-on");
+  }
+  gate.querySelectorAll("[data-enter]").forEach((btn) => {
+    btn.addEventListener("click", () => enterLang(btn.dataset.enter));
   });
+})();
+
+document.querySelectorAll(".langs button").forEach((btn) => {
+  btn.addEventListener("click", () => enterLang(btn.dataset.lang));
 });
 
 const filters = document.getElementById("filters");

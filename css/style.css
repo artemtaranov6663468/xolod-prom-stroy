@@ -177,6 +177,31 @@ section { padding: 36px 0; }
 footer { background: var(--deep); color: #c5dde1; padding: 28px 0 40px; margin-top: 10px; }
 footer strong { color: #fff; }
 footer a { color: #fff; }
+footer .ig { margin: 10px 0 0; }
+footer .ig a { font-weight: 800; }
+
+.lang-gate {
+  position: fixed; inset: 0; z-index: 80;
+  background: #0b1c30 url("img/humo.jpg") center/cover no-repeat;
+  display: grid; place-items: center; padding: 20px;
+}
+.lang-gate::before {
+  content: ""; position: absolute; inset: 0;
+  background: rgba(8, 16, 28, .82);
+}
+.lang-gate[hidden] { display: none; }
+.lang-gate-card {
+  position: relative; z-index: 1; width: min(420px, 100%);
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14);
+  border-radius: 22px; padding: 28px 22px; text-align: center; color: #fff;
+}
+.lang-gate-card img { width: 92px; height: 56px; object-fit: contain; background: #fff; border-radius: 12px; padding: 4px; margin: 0 auto 14px; }
+.lang-gate-card b { display: block; font-size: 18px; letter-spacing: .04em; margin-bottom: 8px; }
+.lang-gate-card p { margin: 0 0 16px; color: #c5d6e6; }
+.lang-gate-card .actions { display: grid; gap: 8px; }
+.lang-gate-card .btn { width: 100%; background: #fff; color: #0c2f55; }
+body.gate-on { overflow: hidden; }
+body.gate-on .wx-bar, body.gate-on .fx-canvas, body.gate-on .dock { visibility: hidden; }
 
 .notes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 14px 0 18px; }
 .notes .note { margin: 0; }
